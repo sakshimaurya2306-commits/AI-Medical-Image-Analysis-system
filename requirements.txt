@@ -1,0 +1,12 @@
+tensorflow==2.15.0
+numpy==1.26.4
+opencv-python==4.8.0.76
+fastapi
+uvicorn
+python-multipart
+streamlit
+requests
+pandas
+matplotlib
+seaborn
+scikit-learn
