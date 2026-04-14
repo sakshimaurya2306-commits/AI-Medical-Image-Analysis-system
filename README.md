@@ -178,6 +178,7 @@ Modular structure
 ### 📊 Dashboard
 ![Dashboard](outputs/heatmaps/dashboard1.jpeg)
 
+---
 
 ![Dashboard](outputs/heatmaps/dashboard2.jpeg)
 
@@ -200,7 +201,8 @@ Modular structure
 
 
 ⚠️ Disclaimer
-This application is an AI prototype built strictly for educational, research, and portfolio purposes. It is not an FDA-approved medical device and must not be used for actual diagnostic or clinical decision-making without the direct supervision of a licensed medical professional.
+This application is an AI prototype built strictly for educational, research, and portfolio purposes.
+It is not an FDA-approved medical device and must not be used for actual diagnostic or clinical decision-making without the direct supervision of a licensed medical professional.
 
 .
 👩‍💻 Author
