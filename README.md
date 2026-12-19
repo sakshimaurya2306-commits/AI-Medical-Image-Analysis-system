@@ -1,7 +1,7 @@
 
-# 🧠 AI-Powered Medical Image Analysis System
+#  AI-Powered Medical Image Analysis System
 
-## 🚀 Project Overview
+##  Project Overview
 
 The **AI-Powered Medical Image Analysis System** is a deep learning-based computer vision project that analyzes medical images such as X-rays or MRI scans and predicts whether a patient is healthy or has a disease.
 
@@ -9,7 +9,7 @@ This project uses publicly available datasets and simulates real-world medical A
 
 ---
 
-## 🎯 Problem Statement
+##  Problem Statement
 
 Medical image diagnosis is:
 - Time-consuming
@@ -24,7 +24,7 @@ This project solves this problem using AI to:
 
 ---
 
-## 🏥 Industry Relevance
+##  Industry Relevance
 
 This project is useful for:
 - Hospitals
@@ -40,7 +40,7 @@ Applications include:
 
 ---
 
-## 🤖 How AI Helps
+##  How AI Helps
 
 ### Simple Explanation:
 AI looks at medical images and tells whether a patient is healthy or sick.
@@ -50,7 +50,7 @@ A Convolutional Neural Network (CNN) learns patterns from labeled medical images
 
 ---
 
-## 🔄 Workflow
+##  Workflow
 
 1. Load dataset
 2. Preprocess images
@@ -62,7 +62,7 @@ A Convolutional Neural Network (CNN) learns patterns from labeled medical images
 
 ---
 
-## 🧰 Tech Stack
+##  Tech Stack
 
 - Python
 - TensorFlow / Keras
@@ -73,7 +73,7 @@ A Convolutional Neural Network (CNN) learns patterns from labeled medical images
 
 ---
 
-## 📂 Dataset
+##  Dataset
 
 Public datasets used:
 - Chest X-Ray Pneumonia Dataset (Kaggle)
@@ -85,7 +85,7 @@ Labels:
 
 ---
 
-## 📁 Project Structure
+##  Project Structure
 ```
 EnvisionAI/
 │
@@ -110,7 +110,7 @@ EnvisionAI/
 
 ---
 
-## ⚙️ Installation
+##  Installation
 
 ### Step 1: Create virtual environment
 
@@ -130,7 +130,7 @@ opencv-python
 scikit-learn
 
 
-🚀 How to Run
+ How to Run
 Train model
 python train.py
 
@@ -141,7 +141,7 @@ Test prediction
 python predict.py
 
 
-📊 Output
+ Output
 Training accuracy graph
 Validation accuracy graph
 Confusion matrix
@@ -149,7 +149,7 @@ Prediction result:
 Normal or Disease detected
 
 
-🧪 Simulation Concept
+ Simulation Concept
 
 Since real hospital data is not available:
 
@@ -158,13 +158,13 @@ X-rays simulate real medical scans
 AI model acts as a diagnostic assistant
 
 
-📈 Results
+ Results
 Accuracy: 85–95% (depends on dataset)
 Fast prediction time
 Lightweight CNN model
 
 
-🧑‍💻 Features
+ Features
 Medical image classification
 CNN deep learning model
 Real-time prediction
@@ -172,10 +172,10 @@ Training visualization
 Modular structure
 
 
-📷 Screenshots 
+ Screenshots 
 
 ```
-### 📊 Dashboard
+###  Dashboard
 ![Dashboard](outputs/heatmaps/dashboard1.jpeg)
 
 ---
@@ -185,7 +185,7 @@ Modular structure
 
 ---
 
-### 📈 Comparison
+###  Comparison
 ![Comparison](outputs/comparisons/Accuracy_graph.jpeg)
 
 ![Comparison](outputs/comparisons/Loss_graph.jpeg)
